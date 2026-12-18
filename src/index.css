@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* التنسيقات العامة للوثيقة والتمرير السلس وتبديل الخطوط حسب اتجاه اللغة */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF8F5;
+    color: #1A1A1A;
+  }
+
+  /* ضبط الخط الأساسي للغة العربية عند تفعيل اتجاه RTL */
+  html[dir='rtl'] body {
+    font-family: 'Cairo', 'Tajawal', sans-serif;
+  }
+
+  /* ضبط الخط الأساسي للغة الإنجليزية عند تفعيل اتجاه LTR */
+  html[dir='ltr'] body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+/* تنسيق شريط التمرير المخصص ليتناغم مع اللون الرخامي والذهبي */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF8F5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D6CEC2;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C59B27;
+}
