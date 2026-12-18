@@ -15,7 +15,7 @@ export const dishCategories = [
 export const dishesData = [
   {
     id: 'lobster-caviar-gold',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.07.36 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.07.36 AM.jpeg`,
     category: 'international',
     title: {
       ar: 'لوبستر مطهو بالزبدة مع الكافيار وأوراق الذهب',
@@ -28,7 +28,7 @@ export const dishesData = [
   },
   {
     id: 'octopus-coral-tuile',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.07.31 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.07.31 AM.jpeg`,
     category: 'international',
     title: {
       ar: 'أخطبوط مشوي فاخر مع رقاقة التويل المقرمشة',
@@ -41,7 +41,7 @@ export const dishesData = [
   },
   {
     id: 'truffle-tagliatelle-porcini',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.09.47 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.09.47 AM.jpeg`,
     category: 'italian',
     title: {
       ar: 'تاجلياتيلي الكمأة السوداء والفطر البري',
@@ -54,7 +54,7 @@ export const dishesData = [
   },
   {
     id: 'oriental-spiced-lamb-rack',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.06.21 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.06.21 AM.jpeg`,
     category: 'oriental',
     title: {
       ar: 'ريش ضأن مشوية بالتوابل الشرقية والأعشاب',
@@ -67,7 +67,7 @@ export const dishesData = [
   },
   {
     id: 'burrata-sourdough-pizza',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.10.46 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.10.46 AM.jpeg`,
     category: 'italian',
     title: {
       ar: 'بيتزا العجين المخمر بجبنة البوراتا الطازجة',
@@ -80,7 +80,7 @@ export const dishesData = [
   },
   {
     id: 'duck-breast-saffron-bearnaise',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.06.10 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.06.10 AM.jpeg`,
     category: 'western',
     title: {
       ar: 'شرائح لحم متبلة بصلصة الزعفران والكلاسيك البيرنيز',
@@ -93,7 +93,7 @@ export const dishesData = [
   },
   {
     id: 'mediterranean-octopus-saffron',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.07.16 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.07.16 AM.jpeg`,
     category: 'international',
     title: {
       ar: 'أخطبوط مشوي على الطريقة المتوسطية بصلصة الزعفران',
@@ -106,7 +106,7 @@ export const dishesData = [
   },
   {
     id: 'levantine-burrata-pomegranate-crostini',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.17.03 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.17.03 AM.jpeg`,
     category: 'oriental',
     title: {
       ar: 'توست مقرمش باللبنة الكريمية والرمان والزعتر',
@@ -119,7 +119,7 @@ export const dishesData = [
   },
   {
     id: 'fine-dining-mushroom-tagliolini',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.09.00 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.09.00 AM.jpeg`,
     category: 'international',
     title: {
       ar: 'تاجليوليني الفطر الفاخر مع رقاقة البارميزان',
@@ -132,7 +132,7 @@ export const dishesData = [
   },
   {
     id: 'spiced-golden-veloute-soup',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.08.08 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.08.08 AM.jpeg`,
     category: 'oriental',
     title: {
       ar: 'شوربة العدس واليقطين الذهبية بالتوابل الشرقية',
@@ -145,7 +145,7 @@ export const dishesData = [
   },
   {
     id: 'wood-fired-margherita-pizza',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.10.42 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.10.42 AM.jpeg`,
     category: 'italian',
     title: {
       ar: 'بيتزا مارغريتا نابوليتانا في فرن الحطب',
@@ -158,7 +158,7 @@ export const dishesData = [
   },
   {
     id: 'provencal-ratatouille-tian',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.15.30 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.15.30 AM.jpeg`,
     category: 'western',
     title: {
       ar: 'راتاتوي بروفنسال على الطريقة الفرنسية الكلاسيكية',
@@ -171,7 +171,7 @@ export const dishesData = [
   },
   {
     id: 'fettuccine-alfredo-parmesan',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.08.45 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.08.45 AM.jpeg`,
     category: 'italian',
     title: {
       ar: 'فيتوتشيني ألفريدو المصنوعة يدوياً مع البارميزان',
@@ -184,7 +184,7 @@ export const dishesData = [
   },
   {
     id: 'mushroom-ravioli-sage-butter',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.09.12 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.09.12 AM.jpeg`,
     category: 'italian',
     title: {
       ar: 'رافيولي الفطر المحضّر يدوياً بزبدة المريمية',
@@ -197,7 +197,7 @@ export const dishesData = [
   },
   {
     id: 'roasted-potatoes-whipped-cream',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.05.38 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.05.38 AM.jpeg`,
     category: 'western',
     title: {
       ar: 'بطاطس مشوية مكرملة مع كريمة الأعشاب المخفوقة',
@@ -210,7 +210,7 @@ export const dishesData = [
   },
   {
     id: 'lasagna-alla-bolognese',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.11.34 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.11.34 AM.jpeg`,
     category: 'italian',
     title: {
       ar: 'لازانيا بولونيز الكلاسيكية بصلصة البشاميل',
@@ -223,7 +223,7 @@ export const dishesData = [
   },
   {
     id: 'ricotta-spinach-cannelloni',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.12.45 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.12.45 AM.jpeg`,
     category: 'italian',
     title: {
       ar: 'كانيلوني الريكوتا والسبانخ بصلصة الطماطم',
@@ -236,7 +236,7 @@ export const dishesData = [
   },
   {
     id: 'pizza-bianca-wild-mushrooms',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.11.06 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.11.06 AM.jpeg`,
     category: 'italian',
     title: {
       ar: 'بيتزا بيانكا بالفطر البري والزعتر الأخضر',
@@ -249,7 +249,7 @@ export const dishesData = [
   },
   {
     id: 'rosemary-tomato-focaccia',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.16.38 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.16.38 AM.jpeg`,
     category: 'italian',
     title: {
       ar: 'خبز الفوكاشيا بالروزماري والطماطم الكرزية',
@@ -262,7 +262,7 @@ export const dishesData = [
   },
   {
     id: 'heirloom-tomato-bruschetta',
-    image: '/images/WhatsApp Image 2026-12-08 at 10.16.45 AM.jpeg',
+    image: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-12-08 at 10.16.45 AM.jpeg`,
     category: 'italian',
     title: {
       ar: 'بروسكيتا الطماطم الطازجة والريحان والبلسمك',

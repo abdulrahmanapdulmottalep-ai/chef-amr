@@ -2,13 +2,15 @@
 // يضم صور البورتريه الرسمية، الوجهات السياحية، الخبرات الفندقية، وبيانات التواصل المباشر
 
 // مسارات صور البورتريه الرسمية للشيف عمرو أحمد مراد
+const base = import.meta.env.BASE_URL;
+
 export const chefPortraits = {
   // صورة الشيف بالزي الأسود الرسمي في المطبخ - تُستخدم في الواجهة الرئيسية
-  heroBlackUniform: '/images/WhatsApp Image 2026-12-08 at 9.37.07 AM.jpeg',
+  heroBlackUniform: `${base}images/WhatsApp Image 2026-12-08 at 9.37.07 AM.jpeg`,
   // صورة الشيف بالزي الأبيض الرسمي أثناء الاستراحة الفندقية - تُستخدم في قسم النبذة والفلسفة
-  aboutWhiteUniform: '/images/WhatsApp Image 2026-12-08 at 10.27.40 AM.jpeg',
+  aboutWhiteUniform: `${base}images/WhatsApp Image 2026-12-08 at 10.27.40 AM.jpeg`,
   // صورة الشيف الاحتفالية في منتجع جولدن بيتش الغردقة بشعار Worldchefs - تُستخدم في قسم المسيرة المهنية
-  journeyResortPortrait: '/images/WhatsApp Image 2026-12-08 at 9.39.16 AM.jpeg',
+  journeyResortPortrait: `${base}images/WhatsApp Image 2026-12-08 at 9.39.16 AM.jpeg`,
 };
 
 // بيانات التواصل المباشر الرسمية (بدون أي نماذج حجز أو متجر إلكتروني)
