@@ -14,8 +14,28 @@ export default function App() {
   // حالة اللغة الحالية: تبدأ بالعربية مع إمكانية التبديل السلس إلى الإنجليزية
   const [lang, setLang] = useState('ar');
 
+  // حالة الوضع المظلم / الفاتح مع الحفظ في localStorage
+  const [theme, setTheme] = useState(() => {
+    if (typeof window !== 'undefined') {
+      return localStorage.getItem('theme') === 'dark' ? 'dark' : 'light';
+    }
+    return 'light';
+  });
+
   // اختيار قاموس الترجمة المطابق للغة الحالية
   const t = translations[lang];
+
+  // مزامنة كلاس dark على عنصر html وحفظ التفضيل
+  useEffect(() => {
+    const isDark = theme === 'dark';
+    document.documentElement.classList.toggle('dark', isDark);
+    localStorage.setItem('theme', theme);
+  }, [theme]);
+
+  // دالة التبديل بين الوضع الفاتح والمظلم
+  const handleToggleTheme = () => {
+    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
+  };
 
   // مزامنة اتجاه الوثيقة (dir) ولغة الصفحة (lang) وعنوان المتصفح عند تغيير اللغة
   useEffect(() => {
@@ -38,12 +58,18 @@ export default function App() {
     <MotionConfig reducedMotion="user">
       <div
         dir={lang === 'ar' ? 'rtl' : 'ltr'}
-        className={`min-h-screen bg-[#FAF8F5] text-[#1A1A1A] ${
+        className={`min-h-screen bg-[#FAF8F5] dark:bg-[#0F0E0D] text-[#1A1A1A] dark:text-[#F5F2EB] transition-colors duration-300 ${
           lang === 'ar' ? 'font-cairo' : 'font-jakarta'
         }`}
       >
         {/* شريط التنقل العلوي الثابت */}
-        <Navbar lang={lang} onToggleLang={handleToggleLang} t={t} />
+        <Navbar
+          lang={lang}
+          onToggleLang={handleToggleLang}
+          theme={theme}
+          onToggleTheme={handleToggleTheme}
+          t={t}
+        />
 
         {/* المحتوى الرئيسي للموقع مرتباً حسب الأقسام الخمسة */}
         <main>

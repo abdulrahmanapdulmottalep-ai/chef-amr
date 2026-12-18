@@ -49,7 +49,7 @@ export default function SignatureDishesSection({ lang, t }) {
   return (
     <section
       id="dishes"
-      className="py-20 sm:py-28 bg-white border-t border-[#EAE4DC] overflow-hidden"
+      className="py-20 sm:py-28 bg-white dark:bg-[#151311] border-t border-[#EAE4DC] dark:border-[#2C2723] overflow-hidden transition-colors duration-300"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
         {/* ترويسة المعرض وشريط أزرار التصفية */}
@@ -61,27 +61,27 @@ export default function SignatureDishesSection({ lang, t }) {
           className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12"
         >
           <div className="max-w-2xl">
-            <span className="inline-block text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-[#9A7B2C] mb-3">
+            <span className="inline-block text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-[#9A7B2C] dark:text-[#D4AF37] mb-3">
               {t.dishes.sectionTag}
             </span>
             <h2
-              className={`text-3xl sm:text-4xl lg:text-[42px] font-bold text-[#1A1A1A] leading-tight mb-4 ${
+              className={`text-3xl sm:text-4xl lg:text-[42px] font-bold text-[#1A1A1A] dark:text-[#F5F2EB] leading-tight mb-4 ${
                 lang === 'en' ? 'font-playfair' : 'font-cairo'
               }`}
             >
               {t.dishes.heading}
             </h2>
-            <p className="text-base text-[#5C5852] leading-relaxed">
+            <p className="text-base text-[#5C5852] dark:text-[#B5AEA4] leading-relaxed">
               {t.dishes.subheading}
             </p>
           </div>
 
           {/* عداد الأطباق المعروضة حالياً */}
-          <div className="inline-flex items-center gap-2 self-start lg:self-end px-4 py-2 rounded-full bg-[#FAF8F5] border border-[#EAE4DC]">
-            <span className="text-sm font-bold text-[#9A7B2C]">
+          <div className="inline-flex items-center gap-2 self-start lg:self-end px-4 py-2 rounded-full bg-[#FAF8F5] dark:bg-[#1E1B18] border border-[#EAE4DC] dark:border-[#2C2723]">
+            <span className="text-sm font-bold text-[#9A7B2C] dark:text-[#D4AF37]">
               {filteredDishes.length}
             </span>
-            <span className="text-xs sm:text-sm font-medium text-[#5C5852]">
+            <span className="text-xs sm:text-sm font-medium text-[#5C5852] dark:text-[#B5AEA4]">
               {t.dishes.countLabel}
             </span>
           </div>
@@ -104,15 +104,15 @@ export default function SignatureDishesSection({ lang, t }) {
                 onClick={() => setActiveCategory(category.id)}
                 className={`relative px-5 py-2.5 rounded-full text-sm font-semibold transition-colors duration-300 border ${
                   isSelected
-                    ? 'text-white border-transparent'
-                    : 'bg-[#FAF8F5] text-[#5C5852] border-[#EAE4DC] hover:border-[#C59B27] hover:text-[#1A1A1A]'
+                    ? 'text-white dark:text-[#12100E] border-transparent'
+                    : 'bg-[#FAF8F5] dark:bg-[#1E1B18] text-[#5C5852] dark:text-[#B5AEA4] border-[#EAE4DC] dark:border-[#2C2723] hover:border-[#C59B27] hover:text-[#1A1A1A] dark:hover:text-[#F5F2EB]'
                 }`}
               >
                 {isSelected && (
                   <motion.span
                     layoutId="activeDishCategoryPill"
                     transition={{ duration: 0.35, ease: LUXURY_EASE }}
-                    className="absolute inset-0 rounded-full bg-[#1A1A1A] shadow-sm"
+                    className="absolute inset-0 rounded-full bg-[#1A1A1A] dark:bg-[#C59B27] shadow-sm"
                   />
                 )}
                 <span className="relative z-10">{category.label[lang]}</span>
@@ -136,10 +136,10 @@ export default function SignatureDishesSection({ lang, t }) {
                 animate="visible"
                 exit="exit"
                 onClick={() => setSelectedDish(dish)}
-                className="group cursor-pointer rounded-3xl overflow-hidden bg-[#FAF8F5] border border-[#EAE4DC] hover:border-[#C59B27]/60 shadow-sm hover:shadow-luxury transition-all duration-500 flex flex-col"
+                className="group cursor-pointer rounded-3xl overflow-hidden bg-[#FAF8F5] dark:bg-[#1E1B18] border border-[#EAE4DC] dark:border-[#2C2723] hover:border-[#C59B27]/60 dark:hover:border-[#C59B27]/60 shadow-sm hover:shadow-luxury transition-all duration-500 flex flex-col"
               >
                 {/* حاوية الصورة مع تكبير سلس scale-105 خلال 700ms وتدرج ذهبي دافئ عند التحويم */}
-                <div className="relative aspect-[4/5] overflow-hidden bg-[#EAE4DC]/40">
+                <div className="relative aspect-[4/5] overflow-hidden bg-[#EAE4DC]/40 dark:bg-[#2C2723]/40">
                   <img
                     src={dish.image}
                     alt={dish.title[lang]}

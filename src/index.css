@@ -10,6 +10,11 @@
     color: #1A1A1A;
   }
 
+  html.dark {
+    background-color: #0F0E0D;
+    color: #F5F2EB;
+  }
+
   /* ضبط الخط الأساسي للغة العربية عند تفعيل اتجاه RTL */
   html[dir='rtl'] body {
     font-family: 'Cairo', 'Tajawal', sans-serif;
@@ -30,9 +35,17 @@
   background: #FAF8F5;
 }
 
+html.dark ::-webkit-scrollbar-track {
+  background: #0F0E0D;
+}
+
 ::-webkit-scrollbar-thumb {
   background: #D6CEC2;
   border-radius: 9999px;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #332E28;
 }
 
 ::-webkit-scrollbar-thumb:hover {

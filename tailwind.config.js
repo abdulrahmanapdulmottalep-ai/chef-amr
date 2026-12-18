@@ -1,6 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 // ملف إعدادات Tailwind CSS المخصص بالهوية البصرية الفاخرة والألوان والخطوط
 export default {
+  darkMode: 'class',
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
