@@ -5,8 +5,8 @@
 const base = import.meta.env.BASE_URL;
 
 export const chefPortraits = {
-  // صورة الشيف بالزي الأسود الرسمي في المطبخ - تُستخدم في الواجهة الرئيسية
-  heroBlackUniform: `${base}images/WhatsApp Image 2026-12-08 at 9.37.07 AM.jpeg`,
+  // صورة الشيف بالزي الرسمي في منتجع جولدن بيتش - تُستخدم في الواجهة الرئيسية
+  heroBlackUniform: `${base}images/chef-amr-hero.jpg`,
   // صورة الشيف بالزي الأبيض الرسمي أثناء الاستراحة الفندقية - تُستخدم في قسم النبذة والفلسفة
   aboutWhiteUniform: `${base}images/WhatsApp Image 2026-12-08 at 10.27.40 AM.jpeg`,
   // صورة الشيف الاحتفالية في منتجع جولدن بيتش الغردقة بشعار Worldchefs - تُستخدم في قسم المسيرة المهنية
@@ -40,7 +40,7 @@ export const careerDestinations = [
     period: { ar: 'القيادة التنفيذية الحالية', en: 'Executive Leadership' },
     city: { ar: 'الغردقة', en: 'Hurghada' },
     property: { ar: 'منتجع جولدن بيتش ريزورت', en: 'Golden Beach Resort' },
-    role: { ar: 'شيف عمومي تنفيذي', en: 'Executive Chef' },
+    role: { ar: 'مساعد شيف عمومي', en: 'Executive Sous Chef' },
     description: {
       ar: 'قيادة المنظومة الغذائية الكاملة في منتجع جولدن بيتش الغردقة، وتطوير قوائم المطاعم المتخصصة والبوفيهات العالمية وفق أعلى معايير الضيافة الدولية وسلامة الغذاء.',
       en: 'Spearheading all culinary operations at Golden Beach Resort Hurghada, crafting international buffets, specialty à la carte menus, and maintaining five-star hospitality & HACCP standards.',

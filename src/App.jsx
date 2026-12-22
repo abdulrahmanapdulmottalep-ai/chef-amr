@@ -44,8 +44,8 @@ export default function App() {
     document.documentElement.setAttribute('lang', lang);
     document.title =
       lang === 'ar'
-        ? 'الشيف عمرو أحمد مراد | شيف عمومي تنفيذي'
-        : 'Chef Amr Ahmed Mourad | Executive Chef Portfolio';
+        ? 'الشيف عمرو أحمد مراد | مساعد شيف عمومي'
+        : 'Chef Amr Ahmed Mourad | Executive Sous Chef Portfolio';
   }, [lang]);
 
   // دالة التبديل بين العربية والإنجليزية

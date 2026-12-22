@@ -6,7 +6,7 @@ export const translations = {
     // شريط التنقل العلوي
     nav: {
       brandName: 'عمرو مراد',
-      brandRole: 'شيف عمومي تنفيذي',
+      brandRole: 'مساعد شيف عمومي',
       links: [
         { id: 'hero', label: 'الرئيسية' },
         { id: 'about', label: 'عن الشيف' },
@@ -23,7 +23,7 @@ export const translations = {
       badge: 'أكثر من ٢٤ عاماً من الخبرة الفندقية',
       eyebrow: 'ملف الأعمال الرسمي • القيادة التنفيذية لفنون الطهي',
       name: 'الشيف عمرو أحمد مراد',
-      title: 'شيف عمومي | أكثر من ٢٤ عاماً من التميز في فنون الطهي',
+      title: 'مساعد شيف عمومي | أكثر من ٢٤ عاماً من التميز في فنون الطهي',
       bio: 'أكثر من عقدين من القيادة الفندقية وصناعة التجارب الذوقية الرفيعة في كبرى الفنادق والمنتجعات السياحية، بجمع متقن بين المطبخ العالمي والإيطالي والشرقي والغربي.',
       ctaPrimary: 'استكشف الأطباق المميزة',
       ctaSecondary: 'تواصل مع الشيف',
@@ -97,7 +97,7 @@ export const translations = {
     // Top Navigation Bar
     nav: {
       brandName: 'Amr Mourad',
-      brandRole: 'Executive Chef',
+      brandRole: 'Executive Sous Chef',
       links: [
         { id: 'hero', label: 'Home' },
         { id: 'about', label: 'About' },
@@ -114,7 +114,7 @@ export const translations = {
       badge: '24+ Years Experience',
       eyebrow: 'Official Portfolio • Culinary Executive Leadership',
       name: 'Chef Amr Ahmed Mourad',
-      title: 'Executive Chef | 24+ Years of Culinary Excellence',
+      title: 'Executive Sous Chef | 24+ Years of Culinary Excellence',
       bio: 'Over two decades of executive kitchen leadership across premier international resorts and luxury hotels, uniting mastery in International, Italian, Oriental, and Western cuisines.',
       ctaPrimary: 'Explore Signature Dishes',
       ctaSecondary: 'Direct Contact',
